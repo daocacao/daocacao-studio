@@ -1,47 +1,35 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="ru">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/app/">
-
   <meta charset="UTF-8">
+  <base href="/app/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#3C5B4E">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Журнал игрока в настольные RPG">
-
-  <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Goblin Memo">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Goblin Memo</title>
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+  <title>Goblin Memo</title>
+  <style>
+    #launch {position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:24px;
+      background:#f7f8f7;color:#242824;font:1rem/1.5 system-ui,sans-serif;text-align:center}
+    #launch h1 {margin:0;font:600 1.875rem/1.2 Georgia,serif;letter-spacing:-.035em}
+    #launch p {margin:12px auto;color:#465449;max-width:32ch}
+    #launch a {color:#34604d;text-underline-offset:4px;display:inline-block;padding:12px}
+  </style>
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
+  <div id="launch">
+    <div>
+      <h1>Goblin Memo</h1>
+      <p id="status" role="status">Открываем журнал…</p>
+      <div id="retry" hidden><a href="/app/">Повторить</a><a href="/support/">Помощь</a></div>
+      <noscript>Чтобы открыть журнал, включи JavaScript.</noscript>
+    </div>
+  </div>
   <script>
     (() => {
       const url = new URL(window.location.href);
@@ -54,10 +42,44 @@
         window.location.replace(url.href);
         return;
       }
-      const bootstrap = document.createElement('script');
-      bootstrap.src = 'flutter_bootstrap.js';
-      bootstrap.async = true;
-      document.body.appendChild(bootstrap);
+      const launch = document.getElementById('launch');
+      const status = document.getElementById('status');
+      const retry = document.getElementById('retry');
+      const slow = setTimeout(() => {
+        status.textContent = 'Загрузка занимает больше времени, чем обычно. Проверь соединение.';
+        retry.hidden = false;
+      }, 20000);
+      function failed() {
+        clearTimeout(slow);
+        status.textContent = 'Не удалось открыть журнал. Проверь соединение и попробуй ещё раз.';
+        retry.hidden = false;
+      }
+      function scriptError(event) {
+        if (event.target instanceof HTMLScriptElement) failed();
+      }
+      window.journalLoadFailed = failed;
+      window.addEventListener('error', scriptError, true);
+      window.addEventListener('flutter-first-frame', () => {
+        clearTimeout(slow);
+        window.removeEventListener('error', scriptError, true);
+        launch.remove();
+      }, {once:true});
+      const preload = document.createElement('link');
+      preload.rel = 'preload';
+      preload.as = 'script';
+      preload.href = 'main.dart.js?v=74ee2060d11c';
+      document.head.appendChild(preload);
+      function script(src) {
+        return new Promise((resolve, reject) => {
+          const tag = document.createElement('script');
+          tag.onload = resolve;
+          tag.onerror = reject;
+          tag.src = src;
+          document.head.appendChild(tag);
+        });
+      }
+      Promise.all([script('flutter.js?v=2beb1ce6b159'), script('flutter_bootstrap-654b578976fa.js')])
+        .then(() => window.startJournal()).catch(failed);
     })();
   </script>
 </body>
