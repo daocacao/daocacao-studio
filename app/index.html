@@ -42,6 +42,23 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    (() => {
+      const url = new URL(window.location.href);
+      const loopback = url.hostname === 'localhost' ||
+        url.hostname.endsWith('.localhost') ||
+        url.hostname.startsWith('127.') && /^127[.]\d+[.]\d+[.]\d+$/.test(url.hostname) ||
+        url.hostname === '[::1]';
+      if (url.protocol === 'http:' && !loopback) {
+        url.protocol = 'https:';
+        window.location.replace(url.href);
+        return;
+      }
+      const bootstrap = document.createElement('script');
+      bootstrap.src = 'flutter_bootstrap.js';
+      bootstrap.async = true;
+      document.body.appendChild(bootstrap);
+    })();
+  </script>
 </body>
 </html>
