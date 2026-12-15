@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 510" fill="none">
+<title>The last light at Salt Point</title>
+<defs>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(29)"><path d="M2 0v7" stroke="#9BE0C3" stroke-width="1.4"/></pattern>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#111318"/></pattern>
+  <g id="star" fill="#F4F2ED"><path d="M0 -12 2 -2 10 0 2 2 0 12 -2 2 -10 0 -2 -2Z"/></g>
+  <g id="wave" stroke="#9BE0C3" stroke-width="2"><path d="M0 0q8 8 16 0 8 8 16 0 8 8 16 0"/></g>
+  <g id="gull" stroke="#F4F2ED" stroke-width="2.5"><path d="M0 0q10 -2 17 6 2 -8 12 -10"/></g>
+  <clipPath id="moon"><circle cx="330" cy="233" r="186"/></clipPath>
+</defs>
+<circle cx="330" cy="233" r="186" fill="#9BE0C3"/>
+<g clip-path="url(#moon)">
+  <path d="M120 136h85l-76 7h74l-97 7M279 75h178l30 6H306l49-4M405 184h170v16H374l90-4h-93l79-7M132 271h117l-91 5h100l-100 7" fill="#111318"/>
+  <path d="M138 337 196 301l19 5 71-53 45 21 43-13 51 28 80-27 28 42v132H97Z" fill="url(#dots)"/>
+  <path d="M130 335h430v160H130Z" fill="#111318"/>
+  <path d="M135 347h380M143 361h369M187 385h280M200 407h269" stroke="#9BE0C3" stroke-width="2"/>
+</g>
+<circle cx="330" cy="233" r="205" stroke="#9BE0C3" stroke-opacity=".52" stroke-dasharray="2 7"/>
+<path d="M240 138 555 63v117l-315-27Z" fill="#F2D46F"/>
+<path d="M263 134 578 54M263 156l317 33" stroke="#F2D46F" stroke-width="1.5"/>
+<path d="M66 358 121 299l32-9 23-28 59-16 40 23 13 27 52 9 35 42 21 9 41 31-46 13-177-6-98-12-75-12Z" fill="#111318"/>
+<path d="M42 370 121 299l32-9 23-28 59-16 40 23 13 27 52 9 35 42 21 9 41 31-38-9-52-26-33-5-46-42-44-13-81 23-48 37Z" fill="url(#hatch)" stroke="#9BE0C3" stroke-width="2"/>
+<path d="m130 346 36-28 55-18-23 30-42 4-52 34Zm127-39-26-8-19 36 29-11 55 25Z" fill="url(#hatch)"/>
+<g stroke="#111318" stroke-width="4" fill="#F4F2ED">
+  <path d="m188 284 19-113h44l20 113Z"/>
+  <path d="m195 244 7-39 51-24 5 31Zm-6 38 4-21 67-31 5 30-48 22Z" fill="#111318"/>
+  <path d="M235 172h16l20 112h-27Z" fill="url(#dots)" stroke="none"/>
+  <path d="M202 122h54v40h-54Z" fill="#F2D46F"/>
+  <path d="M189 159h79v10h-79Zm3-37 37-23 36 23Z"/>
+  <path d="m229 99 0-20M210 123v36m38-36v36m-56-15v15m73-15v15"/>
+  <circle cx="229" cy="85" r="4" fill="#111318"/>
+  <path d="M134 305v-42h46v31Z"/>
+  <path d="m126 265 31-24 33 24Z" fill="#111318"/>
+  <path d="M147 297v-20h10v19" fill="#111318"/>
+</g>
+<path d="M40 370h82m-68 10h98m-37 10h71m108-21h56m8 17h99m-39 8h75m-348 5h78m-22 10h161m-39 13h108m-173 8h48" stroke="#9BE0C3" stroke-width="2"/>
+<path d="M413 328h139l-33 24H441Z" stroke="#111318" stroke-width="4" fill="#F4F2ED"/>
+<path d="M489 331V217m0 8 28 9-28 9" stroke="#111318" stroke-width="4" fill="#111318"/>
+<path d="M480 240v78h-65Q455 297 480 240Z" fill="#111318"/>
+<path d="M498 252v65h43Z" fill="#F4F2ED" stroke="#111318" stroke-width="3"/>
+<path d="M426 352h123m-37 9h65m-91 12h57m-165-8h43" stroke="#9BE0C3" stroke-width="2"/>
+<use href="#wave" x="90" y="415"/><use href="#wave" x="311" y="449"/><use href="#wave" x="508" y="403"/>
+<use href="#star" x="122" y="103"/><use href="#star" x="91" y="242"/><use href="#star" x="552" y="206"/><use href="#star" x="442" y="37"/>
+<g fill="#F4F2ED"><circle cx="164" cy="76" r="2.5"/><circle cx="67" cy="154" r="2.5"/><circle cx="518" cy="49" r="2.5"/><circle cx="238" cy="34" r="2.5"/><circle cx="105" cy="185" r="2.5"/><circle cx="568" cy="246" r="2.5"/></g>
+<g fill="none" stroke="#111318" stroke-width="3"><path d="M318 204q17-3 26 10 6-15 20-17M358 175q14 0 20 8 3-12 17-14M392 220q9-2 16 5 3-8 12-9"/></g>
+</svg>

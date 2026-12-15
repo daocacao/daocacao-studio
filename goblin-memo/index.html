@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goblin Memo — Tabletop RPG journal by DaoCacao</title>
+<meta name="description" content="Keep a personal record of your tabletop RPG campaign. Take quick notes, trace quest clues and review the last session. Try Goblin Memo in your browser, in Russian.">
+<meta name="theme-color" content="#F4F2ED">
+<meta property="og:title" content="Goblin Memo — DaoCacao">
+<meta property="og:description" content="Who gave us the lighthouse key? Find the answer in your campaign journal.">
+<meta property="og:image" content="https://daocacao.online/mark.png">
+<link rel="canonical" href="https://daocacao.online/goblin-memo/">
+<link rel="icon" href="/mark.png">
+<link rel="stylesheet" href="/site.css">
+<script defer src="/site.js"></script>
+</head>
+<body data-en="Goblin Memo — Tabletop RPG journal by DaoCacao" data-ru="Goblin Memo — Журнал для настольных RPG от DaoCacao">
+<header class="wrap bar">
+<a class="logo" href="/"><img width="42" height="42" src="/mark.png" alt="">DaoCacao</a>
+<nav>
+<a href="#example" class="optional"><span lang="en">Example</span><span lang="ru">Пример</span></a>
+<a href="/support/"><span lang="en">Support</span><span lang="ru">Помощь</span></a>
+<button data-lang>RU</button>
+</nav>
+</header>
+<main>
+<section class="wrap dark showcase product">
+<div class="copy">
+<div class="label"><span lang="en">Tabletop RPG journal</span><span lang="ru">Журнал для настольных RPG</span></div>
+<h1>Goblin Memo</h1>
+<p class="lead" lang="en">Jot down a clue between dice rolls. Come back next week to a recap of the story and the quests you left open.</p>
+<p class="lead" lang="ru">Запиши зацепку между бросками кубиков. Через неделю открой краткий пересказ игры и вспомни, какие квесты остались у партии.</p>
+<div class="actions"><a class="button" href="/app/"><span lang="en">Open journal</span><span lang="ru">Открыть журнал</span></a><a href="#example"><span lang="en">Try the example</span><span lang="ru">Посмотреть пример</span></a></div>
+<p class="note" lang="en">Web beta · Russian interface<br>AI features require your own API key.</p>
+<p class="note" lang="ru">Бета в браузере · Интерфейс на русском<br>Для ИИ-функций нужен свой API-ключ.</p>
+</div>
+<img src="/light.svg" width="620" height="510" alt="">
+</section>
+<section class="wrap demo" id="example">
+<div>
+<div class="label"><span lang="en">Interactive example</span><span lang="ru">Интерактивный пример</span></div>
+<h2 lang="en">Who gave us the lighthouse key?</h2>
+<h2 lang="ru">Кто дал нам ключ от маяка?</h2>
+<p lang="en" class="lead">Follow a single clue from the night’s notes to your next move. Switch between the journal views to explore this fictional campaign.</p>
+<p lang="ru" class="lead">Проследи путь одной зацепки от заметки до следующего шага партии. Переключай вкладки в примере вымышленной кампании.</p>
+</div>
+<div class="journal">
+<div class="head">
+<strong><span lang="en">The last light at Salt Point</span><span lang="ru">Последний огонь Соляного мыса</span></strong>
+<small><span lang="en">Session 4 · The flooded harbor</span><span lang="ru">Игра 4 · Затопленная гавань</span></small>
+</div>
+<div class="choices">
+<button aria-pressed="true" aria-controls="story"><span lang="en">Journal</span><span lang="ru">Хроника</span></button>
+<button aria-pressed="false" aria-controls="recap"><span lang="en">Recap</span><span lang="ru">Ранее</span></button>
+<button aria-pressed="false" aria-controls="focus"><span lang="en">Focus</span><span lang="ru">Фокус</span></button>
+<button aria-pressed="false" aria-controls="quests"><span lang="en">Quests</span><span lang="ru">Квесты</span></button>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<div id="story" class="entry">
+<div class="labelSmall"><span lang="en">At the table</span><span lang="ru">За игровым столом</span></div>
+<p lang="en"><mark class="person">Mara</mark> gave us the brass key. Promised her we’d <mark class="quest">light the beacon</mark> at <mark>Salt Point</mark> before the ferry arrives.</p>
+<p lang="ru"><mark class="person">Мара</mark> дала нам латунный ключ. Обещали ей <mark class="quest">зажечь маяк</mark> на <mark>Соляном мысе</mark> до прихода парома.</p>
+<p class="sub" lang="en">The tide has already covered the causeway.</p>
+<p class="sub" lang="ru">Прилив уже скрыл дорогу к башне.</p>
+</div>
+<div id="recap" class="entry" hidden>
+<div class="labelSmall"><span lang="en">Last session</span><span lang="ru">Прошлая игра</span></div>
+<p lang="en">With Mara’s key in hand, the party set out for Salt Point. High tide cut off the road to the lighthouse.</p>
+<p lang="ru">Получив ключ от Мары, партия отправилась на Соляной мыс. Прилив отрезал дорогу к маяку.</p>
+<p class="sub" lang="en">From the journal · “Mara gave us the brass key.”</p>
+<p class="sub" lang="ru">Из хроники · «Мара дала нам латунный ключ».</p>
+</div>
+<div id="focus" class="entry" hidden>
+<div class="labelSmall"><span lang="en">Party focus</span><span lang="ru">Фокус партии</span></div>
+<p lang="en">Reach the lighthouse before the ferry arrives. The party has the key and needs another way across.</p>
+<p lang="ru">Добраться до маяка раньше парома. Ключ у партии, осталось найти другой путь через воду.</p>
+<p class="sub" lang="en">Open question · Is there a boat in the harbor?</p>
+<p class="sub" lang="ru">Открытый вопрос · Есть ли лодка в гавани?</p>
+</div>
+<div id="quests" class="entry" hidden>
+<div class="labelSmall"><span lang="en">Active quest</span><span lang="ru">Активный квест</span></div>
+<p lang="en"><mark class="quest">Light the beacon</mark> at Salt Point.</p>
+<p lang="ru"><mark class="quest">Зажечь маяк</mark> на Соляном мысе.</p>
+<p class="sub" lang="en">Done · Collect the key from Mara.<br>Next · Find a safe crossing to the tower.</p>
+<p class="sub" lang="ru">Сделано · Получить ключ у Мары.<br>Дальше · Найти безопасную переправу к башне.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap row">
+<div>
+<div class="label"><span lang="en">Your first session</span><span lang="ru">Первая игра</span></div>
+<h2 lang="en">At the table and between games</h2>
+<h2 lang="ru">За столом и между играми</h2>
+</div>
+<div lang="en">
+<div class="offer"><h3>Keep one journal per adventure</h3><p>Create a module and write your first note. Star an important episode so it can resurface in a future recap.</p></div>
+<div class="offer"><h3>Connect the clues</h3><p>With AI enabled, Goblin Memo sends notes and campaign context to the provider you select. It can link people, places and quests. Check its suggestions against the original entries.</p></div>
+<div class="offer"><h3>Pick up where you left off</h3><p>Review the last session, the last three or the whole campaign. Open the quest log to see what you promised and what to do next.</p></div>
+</div>
+<div lang="ru">
+<div class="offer"><h3>Отдельный журнал для каждого приключения</h3><p>Создай модуль и добавь первую запись. Отметь важный эпизод звёздочкой, чтобы он мог попасть в будущий пересказ.</p></div>
+<div class="offer"><h3>Связи между зацепками</h3><p>Когда включён ИИ, журнал отправляет заметки и контекст кампании выбранному провайдеру. Модель помогает связать людей, места и квесты. Её выводы можно сверить с исходными записями.</p></div>
+<div class="offer"><h3>Возвращение к игре</h3><p>Вспомни последнюю игру, три недавние встречи или всю кампанию. В журнале квестов проверь, кому что обещали и что делать дальше.</p></div>
+</div>
+</section>
+<section class="dark">
+<div class="wrap closing">
+<div>
+<div class="label">Goblin Memo</div>
+<h2 lang="en">Start a campaign</h2><h2 lang="ru">Начни кампанию</h2>
+</div>
+<div>
+<p lang="en">Your web journal lives in this browser on this device. Clearing site data can erase it. AI providers may charge for API use.</p>
+<p lang="ru">Журнал хранится в этом браузере на этом устройстве. При очистке данных сайта записи могут пропасть. Провайдеры ИИ могут брать плату за использование API.</p>
+<div class="actions"><a class="button" href="/app/"><span lang="en">Open journal in Russian</span><span lang="ru">Открыть журнал</span></a><a href="/support/"><span lang="en">Get help</span><span lang="ru">Помощь</span></a></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap foot"><span>© 2026 DaoCacao</span><div class="links"><a href="/"><span lang="en">Studio</span><span lang="ru">Студия</span></a><a href="/privacy/"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a><a href="mailto:dmitrii.rodionov@daocacao.online"><span lang="en">Contact</span><span lang="ru">Написать</span></a></div></footer>
+</body>
+</html>
