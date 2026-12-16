@@ -16,6 +16,11 @@
 <link rel="canonical" href="https://daocacao.online/goblin-memo/">
 <link rel="icon" href="/mark.png">
 <link rel="stylesheet" href="/site-v2.css">
+<style>
+.dark .mac-download{background:transparent;color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint);gap:.5em;padding-inline:18px}
+.dark .mac-download:hover{color:var(--ink);background:var(--mint)}
+.product .actions{gap:12px}
+</style>
 <script defer src="/site.js"></script>
 </head>
 <body data-en="Goblin Memo — Tabletop RPG journal by DaoCacao" data-ru="Goblin Memo — Журнал для настольных RPG от DaoCacao">
@@ -35,9 +40,10 @@
 <h1>Goblin Memo</h1>
 <p class="lead" lang="en">Jot down a clue between dice rolls. Come back next week to a recap of the story and the quests you left open.</p>
 <p class="lead" lang="ru">Запиши зацепку между бросками кубиков. Через неделю открой краткий пересказ игры и вспомни, какие квесты остались у партии.</p>
-<div class="actions"><a class="button" href="/app/"><span lang="en">Open journal</span><span lang="ru">Открыть журнал</span></a><a href="#example"><span lang="en">Try the example</span><span lang="ru">Посмотреть пример</span></a></div>
-<p class="note" lang="en">Web beta · English and Russian<br>AI features require your own API key.</p>
-<p class="note" lang="ru">Бета в браузере · Русский и английский<br>Для ИИ-функций нужен свой API-ключ.</p>
+<div class="actions"><a class="button" href="/app/"><span lang="en">Open journal</span><span lang="ru">Открыть журнал</span></a><a class="button mac-download" href="/goblin-memo/GoblinMemo-macOS-1.9.0-15-universal.zip" download aria-describedby="mac-info"><span aria-hidden="true">↓</span><span lang="en">Download for Mac</span><span lang="ru">Скачать для Mac</span></a></div>
+<p class="note" id="mac-info">macOS 13+ · Intel <span lang="en">and</span><span lang="ru">и</span> Apple Silicon · <span lang="en">23 MB</span><span lang="ru">23 МБ</span></p>
+<p class="note" lang="en">Web beta · English and Russian · <a href="#example">Try the example</a><br>AI features on the web require your own API key.</p>
+<p class="note" lang="ru">Бета в браузере · Русский и английский · <a href="#example">Посмотреть пример</a><br>Для работы с ИИ в браузере нужен свой API-ключ.</p>
 </div>
 <img style="max-width:100%;height:auto" src="/light.svg" width="620" height="510" alt="">
 </section>
@@ -96,6 +102,8 @@
 <div class="label"><span lang="en">Screenshots · Demo campaign</span><span lang="ru">Скриншоты · Демо-кампания</span></div>
 <h2 lang="en">The White Cliffs mystery</h2>
 <h2 lang="ru">Тайна Белых скал</h2>
+<p lang="en">Choose <strong>Sample campaign</strong> on the Modules screen to explore the adventure in English or Russian without an API key.</p>
+<p lang="ru">На экране «Модули» выбери <strong>«Пример кампании»</strong>. Пройтись по записям на русском или английском можно без API-ключа.</p>
 <p lang="en">These screenshots show the Russian interface. Open an image to see the party’s notes and Boblin’s card in detail.</p>
 <p lang="ru">Открой скриншот в полном размере, чтобы прочитать записи партии и узнать, что известно Боблину.</p>
 <div class="shots">
@@ -142,8 +150,8 @@
 <h2 lang="en">Start a campaign</h2><h2 lang="ru">Начни кампанию</h2>
 </div>
 <div>
-<p lang="en">Your web journal lives in this browser on this device. Clearing site data can erase it. AI providers may charge for API use.</p>
-<p lang="ru">Журнал хранится в этом браузере на этом устройстве. При очистке данных сайта записи могут пропасть. Провайдеры ИИ могут брать плату за использование API.</p>
+<p lang="en">The web app, direct Mac download and Mac App Store build each keep a separate local journal. They don’t sync. Back up your campaigns before switching versions or clearing site data. AI providers may charge for API use.</p>
+<p lang="ru">Браузер, приложение для Mac с этого сайта и версия для Mac App Store хранят журналы отдельно на устройстве. Записи между ними не синхронизируются. Перед сменой версии или очисткой данных сайта сохрани резервную копию кампаний. Провайдеры ИИ могут брать плату за использование API.</p>
 <div class="actions"><a class="button" href="/app/"><span lang="en">Open journal</span><span lang="ru">Открыть журнал</span></a><a href="/support/"><span lang="en">Get help</span><span lang="ru">Помощь</span></a></div>
 </div>
 </div>
