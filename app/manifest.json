@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#3C5B4E",
     "theme_color": "#3C5B4E",
-    "description": "Журнал игрока в настольные RPG",
+    "description": "Tabletop RPG journal in English and Russian · Журнал настольных RPG на русском и английском",
     "prefer_related_applications": false,
     "icons": [
         {

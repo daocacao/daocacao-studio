@@ -5,7 +5,7 @@
   <base href="/app/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#3C5B4E">
-  <meta name="description" content="Журнал игрока в настольные RPG">
+  <meta name="description" content="Tabletop RPG journal in English and Russian · Журнал настольных RPG на русском и английском">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Goblin Memo">
@@ -27,7 +27,7 @@
       <h1>Goblin Memo</h1>
       <p id="status" role="status">Открываем журнал…</p>
       <div id="retry" hidden><a href="/app/">Повторить</a><a href="/support/">Помощь</a></div>
-      <noscript>Чтобы открыть журнал, включи JavaScript.</noscript>
+      <noscript>Enable JavaScript to open your journal. Чтобы открыть журнал, включи JavaScript.</noscript>
     </div>
   </div>
   <script>
@@ -45,13 +45,25 @@
       const launch = document.getElementById('launch');
       const status = document.getElementById('status');
       const retry = document.getElementById('retry');
+      let saved;
+      try { saved = JSON.parse(localStorage.getItem('flutter.goblin.ui.language')); } catch (_) {}
+      const language = [saved, ...(navigator.languages || [navigator.language])]
+        .map(value => String(value).toLowerCase().split(/[-_]/)[0])
+        .find(value => value === 'ru' || value === 'en') || 'en';
+      document.documentElement.lang = language;
+      const en = language === 'en';
+      if (en) {
+        status.textContent = 'Opening your journal…';
+        retry.children[0].textContent = 'Retry';
+        retry.children[1].textContent = 'Help';
+      }
       const slow = setTimeout(() => {
-        status.textContent = 'Загрузка занимает больше времени, чем обычно. Проверь соединение.';
+        status.textContent = en ? 'Loading is taking longer than usual. Check your connection.' : 'Загрузка занимает больше времени, чем обычно. Проверь соединение.';
         retry.hidden = false;
       }, 20000);
       function failed() {
         clearTimeout(slow);
-        status.textContent = 'Не удалось открыть журнал. Проверь соединение и попробуй ещё раз.';
+        status.textContent = en ? 'Could not open the journal. Check your connection and try again.' : 'Не удалось открыть журнал. Проверь соединение и попробуй ещё раз.';
         retry.hidden = false;
       }
       function scriptError(event) {
@@ -67,7 +79,7 @@
       const preload = document.createElement('link');
       preload.rel = 'preload';
       preload.as = 'script';
-      preload.href = 'main.dart.js?v=74ee2060d11c';
+      preload.href = 'main.dart.js?v=8c2c0bda519d';
       document.head.appendChild(preload);
       function script(src) {
         return new Promise((resolve, reject) => {
@@ -78,7 +90,7 @@
           document.head.appendChild(tag);
         });
       }
-      Promise.all([script('flutter.js?v=2beb1ce6b159'), script('flutter_bootstrap-654b578976fa.js')])
+      Promise.all([script('flutter.js?v=2beb1ce6b159'), script('flutter_bootstrap-b45bd2c49663.js')])
         .then(() => window.startJournal()).catch(failed);
     })();
   </script>
