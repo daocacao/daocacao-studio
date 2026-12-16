@@ -236,3 +236,26 @@
     font-size: .9375rem;
   }
 }
+
+.portfolio-case {
+  padding-block: clamp(42px, 6vw, 84px);
+}
+
+.portfolio-case-result {
+  margin-block: 22px 0;
+}
+
+.portfolio-case-result a {
+  display: block;
+  width: fit-content;
+  font-weight: 650;
+}
+
+.portfolio-case-result img {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border: 1px solid var(--line);
+  margin-bottom: 10px;
+}
