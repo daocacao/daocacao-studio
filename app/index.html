@@ -79,7 +79,7 @@
       const preload = document.createElement('link');
       preload.rel = 'preload';
       preload.as = 'script';
-      preload.href = 'main.dart.js?v=8c2c0bda519d';
+      preload.href = 'main.dart.js?v=0cb50ea8ccdf';
       document.head.appendChild(preload);
       function script(src) {
         return new Promise((resolve, reject) => {
@@ -90,7 +90,7 @@
           document.head.appendChild(tag);
         });
       }
-      Promise.all([script('flutter.js?v=2beb1ce6b159'), script('flutter_bootstrap-b45bd2c49663.js')])
+      Promise.all([script('flutter.js?v=2beb1ce6b159'), script('flutter_bootstrap-5e1dbb25752a.js')])
         .then(() => window.startJournal()).catch(failed);
     })();
   </script>
