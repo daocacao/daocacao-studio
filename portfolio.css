@@ -1,0 +1,238 @@
+.portfolio .wrap {
+  width: min(1200px, calc(100% - 40px));
+}
+
+.portfolio .logo {
+  gap: 10px;
+  font-size: 1rem;
+  letter-spacing: -.02em;
+}
+
+.portfolio .bar {
+  gap: 12px 24px;
+  flex-wrap: wrap;
+}
+
+.portfolio .bar nav {
+  gap: 6px clamp(12px, 1.7vw, 26px);
+  flex-wrap: wrap;
+  white-space: normal;
+}
+
+.portfolio .bar nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.portfolio .bar button {
+  padding-left: 12px;
+  min-height: 44px;
+}
+
+.portfolio .label {
+  color: #575a60;
+  font-size: .75rem;
+}
+
+.portfolio-hero {
+  padding-block: clamp(52px, 6vw, 88px) clamp(52px, 5vw, 72px);
+}
+
+.portfolio-hero h1 {
+  max-width: 900px;
+  margin-block: clamp(18px, 2vw, 30px);
+  font-size: clamp(2.5rem, 7.15vw, 6.5rem);
+  text-wrap: wrap;
+}
+
+.portfolio-hero .lead {
+  max-width: 46ch;
+}
+
+.portfolio .button {
+  gap: .45em;
+}
+
+.portfolio-section {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(28px, 3.2vw, 46px) clamp(48px, 5.8vw, 84px);
+}
+
+.portfolio-section h2 {
+  font-size: clamp(2.125rem, 4.25vw, 3.75rem);
+  margin-bottom: clamp(20px, 2vw, 30px);
+}
+
+.portfolio-grid {
+  display: grid;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.services-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cases-grid {
+  margin-top: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.portfolio-card {
+  padding: clamp(18px, 2vw, 25px);
+  overflow-wrap: anywhere;
+}
+
+.portfolio-card + .portfolio-card {
+  border-left: 1px solid var(--line);
+}
+
+.portfolio-card .label {
+  margin-bottom: 12px;
+}
+
+.portfolio-card h3 {
+  font-size: clamp(1.5rem, 2.1vw, 2rem);
+  margin-bottom: 10px;
+}
+
+.portfolio-card p + p {
+  margin-top: 10px;
+}
+
+.portfolio-card a,
+.portfolio-feature a {
+  display: inline-block;
+  margin-top: 13px;
+  font-weight: 700;
+}
+
+.portfolio-card .project-summary,
+.portfolio-feature .project-summary {
+  font-weight: 700;
+}
+
+.project-status {
+  color: #575a60;
+  font-size: .875rem;
+}
+
+.portfolio-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 14px 32px;
+  padding: clamp(20px, 3.9vw, 48px);
+}
+
+.portfolio-feature .label {
+  color: #d7d4cc;
+}
+
+.portfolio-feature h3 {
+  margin-block: 16px;
+  font-size: clamp(2.5rem, 4.9vw, 4.125rem);
+}
+
+.portfolio-feature .project-summary {
+  margin-bottom: 12px;
+  font-size: clamp(1.125rem, 1.6vw, 1.5rem);
+}
+
+.portfolio-feature p {
+  max-width: 39ch;
+}
+
+.portfolio-feature img {
+  display: block;
+  width: min(100%, 485px);
+  height: auto;
+  justify-self: center;
+}
+
+.portfolio-contact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 0 30px;
+  font-size: 1.125rem;
+}
+
+.portfolio-contact h2 {
+  max-width: 15ch;
+  text-wrap: wrap;
+}
+
+.portfolio-contact p {
+  margin-bottom: 14px;
+  max-width: 44ch;
+}
+
+.portfolio-email {
+  display: block;
+  margin-top: 12px;
+  width: fit-content;
+  overflow-wrap: anywhere;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+@media (max-width: 760px) {
+  .services-grid,
+  .cases-grid,
+  .portfolio-feature,
+  .portfolio-contact {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-card + .portfolio-card {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 490px) {
+  .portfolio .wrap {
+    width: calc(100% - 32px);
+  }
+
+  .portfolio .bar {
+    gap: 6px 14px;
+    padding-block: 12px;
+  }
+
+  .portfolio .bar nav {
+    font-size: .875rem;
+  }
+
+  .portfolio-hero h1 {
+    font-size: clamp(2rem, 10.3vw, 3rem);
+  }
+}
+
+.portfolio-hero h1 {
+  letter-spacing: -.05em;
+}
+
+@media (max-width: 490px) {
+  .portfolio .bar nav {
+    column-gap: 9px;
+    font-size: .8125rem;
+  }
+
+  .portfolio .bar button {
+    padding-left: 7px;
+    font-size: .8125rem;
+  }
+
+  .portfolio .actions {
+    gap: 8px 16px;
+    font-size: .9375rem;
+  }
+
+  .portfolio .button {
+    padding-inline: 16px;
+    font-size: .9375rem;
+  }
+}
