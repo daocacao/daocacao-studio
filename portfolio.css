@@ -194,17 +194,33 @@
 }
 
 .portfolio-contact-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0 18px;
+  display: grid;
+  justify-items: start;
+  gap: 8px;
   font-size: 1rem;
   font-weight: 650;
 }
 
-.portfolio-email {
+.portfolio-contact-email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
   min-width: 0;
+}
+
+.portfolio-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
   overflow-wrap: anywhere;
+}
+
+.portfolio-contact-link svg {
+  flex: none;
 }
 
 .portfolio-copy {
