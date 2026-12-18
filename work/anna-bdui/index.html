@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANNA Money — Backend-driven UI · DaoCacao Studio</title>
+<meta name="description" content="Dmitrii Rodionov helped redesign ANNA Money’s backend-driven UI contracts, integrate them on Android, and co-develop Universal Card.">
+<meta name="theme-color" content="#F4F2ED">
+<link rel="canonical" href="https://daocacao.online/work/anna-bdui/">
+<link rel="icon" href="/mark.png">
+<link rel="stylesheet" href="/site-v2.css">
+<link rel="stylesheet" href="/portfolio.css">
+<script defer src="/site.js"></script>
+</head>
+<body class="portfolio" data-en="ANNA Money — Backend-driven UI · DaoCacao Studio" data-ru="ANNA Money — Интерфейс, управляемый сервером · DaoCacao Studio">
+<header class="wrap bar">
+  <a class="logo" href="/" data-local-link><img width="36" height="36" src="/mark.png" alt="">DaoCacao Studio</a>
+  <nav aria-label="Studio">
+    <a href="/work/" data-local-link><span lang="en">All cases</span><span lang="ru">Все кейсы</span></a>
+    <a href="/#contact" data-local-link><span lang="en">Contact</span><span lang="ru">Контакты</span></a>
+    <button type="button" data-lang>RU</button>
+  </nav>
+</header>
+<main class="wrap">
+  <article class="article portfolio-case">
+    <p class="label"><span lang="en">Client work · ANNA Money</span><span lang="ru">Клиентский проект · ANNA Money</span></p>
+    <h1 lang="en">Backend-driven UI with platform-native rendering</h1>
+    <h1 lang="ru">Сервер описывает интерфейс, клиенты его отрисовывают</h1>
+
+    <div class="portfolio-case-layout">
+      <div class="portfolio-case-copy">
+        <h2 lang="en">Context</h2>
+        <h2 lang="ru">Контекст</h2>
+        <p lang="en">Custom chat card formats and loosely constrained layouts made each new composition harder to support consistently. ANNA Money needed a shared vocabulary for UI elements that clients could render with their own design systems.</p>
+        <p lang="ru">Отдельные форматы карточек чата и слишком свободное описание макетов усложняли поддержку каждой новой комбинации элементов. В ANNA Money нужен был общий набор элементов интерфейса, которые клиенты могли бы отрисовывать средствами своих дизайн-систем.</p>
+
+        <h2 lang="en">My contribution</h2>
+        <h2 lang="ru">Мой вклад</h2>
+        <p lang="en">I helped redesign the versioned UI contracts, worked on the Android integration, and co-developed the first Universal Card for chat. Protobuf defined the contracts used to generate typed models; the server sent JSON, and each client handled its own mapping, rendering, and actions.</p>
+        <p lang="ru">Я участвовал в переработке версионируемых контрактов интерфейса, работал над интеграцией в Android и вместе с командой разработал первую Universal Card для чата. Контракты описывали в Protobuf и по ним генерировали модели; сервер передавал JSON, а каждый клиент сам преобразовывал данные, отрисовывал интерфейс и обрабатывал действия.</p>
+
+        <h2 lang="en">Result</h2>
+        <h2 lang="ru">Результат</h2>
+        <p lang="en">Universal Card started in chat and was adopted on Android, iOS, the web, the agent administration interface, and later Flutter. The older payload formats remained supported during the transition.</p>
+        <p lang="ru">Universal Card впервые применили в чате, а затем стали использовать в Android, iOS, вебе, административном интерфейсе для агентов и позднее во Flutter. На время перехода сохранили поддержку прежних форматов данных.</p>
+      </div>
+      <figure class="portfolio-case-cover">
+        <img src="/work/anna-bdui/cover.webp" width="543" height="446" alt="">
+        <figcaption>
+          <span lang="en">Public architecture diagram: clients receive JSON, map it to platform models, render the UI, and handle actions locally.</span>
+          <span lang="ru">Публичная схема архитектуры: клиенты получают JSON, преобразуют данные в модели приложения, отрисовывают интерфейс и обрабатывают действия на своей стороне.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="actions">
+      <a class="button" href="/#contact" data-local-link><span lang="en">Discuss a project</span><span lang="ru">Обсудить проект</span></a>
+      <a href="https://daocacao.github.io/anna-bdui-case-page.html"><span lang="en">Engineering case study (external)</span><span lang="ru">Инженерный кейс (внешний сайт)</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+</main>
+<footer class="wrap foot">
+  <p><span lang="en">DaoCacao Studio is operated by Dmitrii Rodionov PR Novi Sad, Serbia.</span><span lang="ru">DaoCacao Studio работает от имени ИП Dmitrii Rodionov PR Novi Sad, Сербия.</span></p>
+  <div class="links"><a href="/support/" data-local-link><span lang="en">Support</span><span lang="ru">Поддержка</span></a><a href="/privacy/" data-local-link><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a></div>
+</footer>
+</body>
+</html>
