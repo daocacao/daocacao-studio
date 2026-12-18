@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DaoCacao Studio — Mobile app development</title>
-<meta name="description" content="Dmitrii Rodionov helps small teams launch their first mobile app, fix a difficult flow, and get releases out the door.">
+<meta name="description" content="Work directly with Dmitrii Rodionov to launch your first mobile app or modernize an existing one without pausing releases.">
 <meta name="theme-color" content="#F4F2ED">
 <meta property="og:title" content="DaoCacao Studio — Mobile app development">
-<meta property="og:description" content="Launch a mobile app or make the one you have easier to use. Work directly with Dmitrii Rodionov.">
+<meta property="og:description" content="Launch your first mobile app or modernize an existing one without pausing releases. Work directly with Dmitrii Rodionov.">
 <meta property="og:image" content="https://daocacao.online/mark.png">
 <link rel="canonical" href="https://daocacao.online/">
 <link rel="icon" href="/mark.png">
@@ -20,7 +20,7 @@
   <a class="logo" href="/"><img width="36" height="36" src="/mark.png" alt="">DaoCacao Studio</a>
   <nav aria-label="Studio">
     <a href="#studio"><span lang="en">Services</span><span lang="ru">Услуги</span></a>
-    <a href="#work"><span lang="en">Work</span><span lang="ru">Кейсы</span></a>
+    <a href="/work/" data-local-link><span lang="en">Work</span><span lang="ru">Работы</span></a>
     <a href="#contact"><span lang="en">Contact</span><span lang="ru">Контакты</span></a>
     <button type="button" data-lang>RU</button>
   </nav>
@@ -28,17 +28,30 @@
 <main class="wrap">
   <section class="portfolio-hero">
     <p class="label"><span lang="en">Independent mobile app studio</span><span lang="ru">Независимая студия мобильной разработки</span></p>
-    <h1 lang="en">Put your app in customers’ hands.</h1>
-    <h1 lang="ru">Помогу выпустить ваше приложение</h1>
-    <p class="lead" lang="en">I help small teams launch new mobile apps and make the ones they have easier to use.</p>
-    <p class="lead" lang="ru">Помогаю небольшим командам запускать мобильные приложения и делать удобнее те, что уже работают.</p>
+    <h1 lang="en">Launch or modernize your mobile app</h1>
+    <h1 lang="ru">Запустите или обновите мобильное приложение</h1>
+    <p class="lead" lang="en">I’m Dmitrii Rodionov. I help small teams ship a first version or update an existing app without pausing releases. You’ll work directly with me.</p>
+    <p class="lead" lang="ru">Я Дмитрий Родионов. Помогаю небольшим командам выпустить первую версию или обновить действующее приложение без паузы в релизах. Вы будете работать напрямую со мной.</p>
     <div class="actions">
-      <a class="button" href="#contact"><span lang="en">Tell me about your project</span><span lang="ru">Рассказать о проекте</span><span aria-hidden="true">↗</span></a>
-      <a href="#work"><span lang="en">See work</span><span lang="ru">Смотреть кейсы</span></a>
+      <a class="button" href="#contact"><span lang="en">Discuss a project</span><span lang="ru">Обсудить проект</span></a>
+      <a href="/work/#anna-money" data-local-link><span lang="en">Read the ANNA Money case</span><span lang="ru">Читать кейс ANNA Money</span></a>
     </div>
   </section>
 
-  <section class="portfolio-section" id="studio">
+  <section class="portfolio-proof" id="work" tabindex="-1">
+    <div>
+      <p class="label"><span lang="en">Client work</span><span lang="ru">Клиентский проект</span></p>
+      <h2>ANNA Money</h2>
+    </div>
+    <p lang="en">I helped integrate Flutter into the existing Android app. The team moved the chat to Flutter and launched a closed test.</p>
+    <p lang="ru">Я помог встроить Flutter в существующее Android-приложение. Команда перенесла чат на Flutter и запустила закрытый тест.</p>
+    <div class="portfolio-proof-links">
+      <a href="/work/#anna-money" data-local-link><span lang="en">Read the case</span><span lang="ru">Читать кейс</span></a>
+      <a href="/work/" data-local-link><span lang="en">All case studies</span><span lang="ru">Все кейсы</span></a>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="studio" tabindex="-1">
     <h2 lang="en">What do you need to ship?</h2>
     <h2 lang="ru">С чем помочь?</h2>
     <div class="portfolio-grid services-grid">
@@ -63,9 +76,9 @@
     </div>
   </section>
 
-  <section class="portfolio-section" id="work">
-    <h2 lang="en">What I’ve built</h2>
-    <h2 lang="ru">Избранные проекты</h2>
+  <section class="portfolio-section" id="products">
+    <h2 lang="en">Studio products</h2>
+    <h2 lang="ru">Продукты студии</h2>
     <article class="dark portfolio-feature">
       <div>
         <p class="label"><span lang="en">Studio product · Tabletop RPG</span><span lang="ru">Продукт студии · Настольные ролевые игры</span></p>
@@ -74,43 +87,34 @@
         <p class="project-summary" lang="ru">Кто дал нам ключ от маяка?</p>
         <p lang="en">A campaign journal that keeps characters, clues and unfinished quests together, so players can pick up where they left off.</p>
         <p lang="ru">Журнал кампании хранит персонажей, улики и незавершённые задания в одном месте. Игроки могут продолжить с того места, где остановились.</p>
-        <a href="/goblin-memo/"><span lang="en">Explore Goblin Memo</span><span lang="ru">Открыть Goblin Memo</span> <span aria-hidden="true">↗</span></a>
+        <a href="/goblin-memo/" data-local-link><span lang="en">Explore Goblin Memo</span><span lang="ru">Открыть Goblin Memo</span></a>
       </div>
       <img src="/light.svg" width="620" height="510" alt="" loading="lazy">
     </article>
-    <div class="portfolio-grid cases-grid">
+    <div class="portfolio-grid products-grid">
       <article class="portfolio-card">
         <p class="label"><span lang="en">Studio prototype</span><span lang="ru">Прототип студии</span></p>
-        <h3>Piweb</h3>
+        <h3>PiWeb</h3>
         <p class="project-summary" lang="en">Follow an AI assistant’s work in your browser.</p>
         <p class="project-summary" lang="ru">Следите за работой AI-ассистента в браузере.</p>
         <p lang="en">I built a Flutter client that lets you start a task, follow the assistant’s response as it arrives, and return to the session later.</p>
         <p lang="ru">Я разработал клиент на Flutter. В нём можно запустить задачу, видеть ответ по мере его появления и вернуться к сессии позже.</p>
-        <a href="/piweb/"><span lang="en">See an example run</span><span lang="ru">Посмотреть пример работы</span> <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="portfolio-card">
-        <p class="label"><span lang="en">Client work · ANNA Money</span><span lang="ru">Клиентский проект · ANNA Money</span></p>
-        <h3 lang="en">Keep shipping through a rebuild</h3>
-        <h3 lang="ru">Обновить приложение без паузы в релизах</h3>
-        <p lang="en">I helped introduce Flutter alongside the existing Android app, so the team could modernize one part at a time and keep releasing updates.</p>
-        <p lang="ru">Я помог внедрить Flutter в действующее Android-приложение. Команда смогла обновлять продукт по частям и продолжать выпускать релизы.</p>
-        <a href="https://daocacao.github.io/anna-flutter-migration-case-page.html"><span lang="en">Read the case study</span><span lang="ru">Читать кейс</span> <span aria-hidden="true">↗</span></a>
+        <a href="/piweb/" data-local-link><span lang="en">See an example run</span><span lang="ru">Посмотреть пример работы</span></a>
       </article>
     </div>
   </section>
 
-  <section class="portfolio-section portfolio-contact" id="contact">
+  <section class="portfolio-section portfolio-contact" id="contact" tabindex="-1">
+    <h2 lang="en">Let’s talk about your app</h2>
+    <h2 lang="ru">Обсудим ваше приложение</h2>
     <div>
-      <h2 lang="en">Let’s talk about your app.</h2>
-      <h2 lang="ru">Обсудим ваше приложение</h2>
-    </div>
-    <div>
-      <p lang="en">I’m Dmitrii Rodionov, the developer behind DaoCacao Studio. You’ll work directly with me from our first conversation to the release.</p>
-      <p lang="ru">Я Дмитрий Родионов, разработчик и основатель DaoCacao Studio. Вы будете работать со мной напрямую от первого разговора до релиза.</p>
-      <p lang="en">Tell me what you’re building, what’s ready and where you could use help.</p>
-      <p lang="ru">Расскажите, что вы делаете, что уже готово и где нужна помощь.</p>
-      <a class="button" href="mailto:dmitrii.rodionov@daocacao.online"><span lang="en">Email Dmitrii</span><span lang="ru">Написать Дмитрию</span><span aria-hidden="true">↗</span></a>
-      <a class="portfolio-email" href="mailto:dmitrii.rodionov@daocacao.online">dmitrii.rodionov@daocacao.online</a>
+      <p lang="en">Tell me what you’d like to build or change, where the project stands, and when you’d like to release. I’ll let you know how I can help and suggest a next step.</p>
+      <p lang="ru">Расскажите, что хотите сделать или изменить, на какой стадии проект и когда планируете релиз. Я отвечу, чем могу помочь, и предложу следующий шаг.</p>
+      <div class="portfolio-contact-actions">
+        <a class="portfolio-email" href="mailto:dmitrii.rodionov@daocacao.online?subject=Project%20inquiry" data-subject-en="Project inquiry" data-subject-ru="Обсуждение проекта">dmitrii.rodionov@daocacao.online</a>
+        <button class="portfolio-copy" type="button" data-copy-email hidden><span lang="en">Copy email</span><span lang="ru">Скопировать email</span></button>
+      </div>
+      <p class="portfolio-copy-status" role="status" data-copy-status></p>
     </div>
   </section>
 </main>
